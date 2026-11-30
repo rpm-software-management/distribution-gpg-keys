@@ -283,6 +283,8 @@ https://www.intel.com/content/www/us/en/security-center/pgp-public-key.html
 
 ## Jenkins
 
+https://pkg.jenkins.io/redhat-stable/jenkins.io-2026.key
+
 https://pkg.jenkins.io/redhat-stable/jenkins.io-2023.key
 
 https://pkg.jenkins.io/redhat-stable/jenkins.io.key (used for releases between 2020 and 2023, see https://www.jenkins.io/blog/2023/03/27/repository-signing-keys-changing/)
