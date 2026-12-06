@@ -71,6 +71,10 @@ Extracted from https://update.cs2c.com.cn/NS/V10/V10SP3-2403/os/adv/lic/base/x86
 
 http://mirrors.kernel.org/mageia/distrib/cauldron/x86_64/media/core/release/media_info/pubkey
 
+## Mozilla
+
+https://packages.mozilla.org/rpm/firefox/signing-key.gpg
+
 ## NetBSD
 
 https://cdn.netbsd.org/pub/NetBSD/security/PGP/security-officer@netbsd.org.asc
