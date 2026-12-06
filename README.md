@@ -58,6 +58,7 @@ and for third parties repos:
  * MariaDB
  * MySQL
  * Microsoft
+ * Mozilla
  * Mullvad
  * PostgreSQL RPM Building Project
  * Remi's
