@@ -1,5 +1,5 @@
 Name:		distribution-gpg-keys
-Version:	1.124
+Version:	1.125
 Release:	1%{?dist}
 Summary:	GPG keys of various Linux distributions
 
@@ -53,6 +53,12 @@ cp -a keys/* %{buildroot}%{_datadir}/%{name}/
 %{_datadir}/%{name}/copr
 
 %changelog
+* Mon Dec 07 2026 Miroslav Suchý <msuchy@redhat.com> 1.125-1
+- update copr keys
+- Add Mozilla Firefox RPM repository key
+- Add key for Jenkins 2026
+- Update RPM-GPG-KEY-openSUSE-Backports key to the latest version
+
 * Wed Nov 18 2026 Miroslav Suchý <msuchy@redhat.com> 1.124-1
 - update copr keys
 - Update SUSE signing keys re-signed with SHA-256
