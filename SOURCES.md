@@ -199,6 +199,12 @@ https://github.com/Ultramarine-Linux/packages/tree/umrawhide/ultramarine/gpg-key
 
 https://get.adobe.com/cz/flashplayer/
 
+## Adoptium
+
+https://adoptium.net/news/2021/12/eclipse-temurin-linux-installers-available
+
+https://packages.adoptium.net/artifactory/api/gpg/key/public
+
 ## AnyDesk
 
 https://keys.anydesk.com/repos/RPM-GPG-KEY

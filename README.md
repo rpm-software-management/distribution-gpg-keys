@@ -37,6 +37,7 @@ GPG keys used by various Linux distributions to sign packages.
 and for third parties repos:
 
  * Adobe
+ * Adoptium
  * AnyDesk
  * Bacula
  * Brave
